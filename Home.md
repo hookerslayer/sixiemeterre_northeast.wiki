@@ -1,0 +1,1 @@
+**Sixième Terre** - это военно-политическая текстовая ролевая стратегия (ВПИ), совмещающая для игрового процесса [сообщество ВКонтакте](https://vk.ru/sixieme_terre) и [собственную онлайн-страницу](https://hookerslayer.github.io/sixiemeterre_northeast/).
