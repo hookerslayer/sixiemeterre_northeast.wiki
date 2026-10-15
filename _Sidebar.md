@@ -2,7 +2,7 @@
 
 ***
 
-> * [Главная страница](Sixieme-Terre-Wiki)
+> * [Главная страница](https://github.com/hookerslayer/sixiemeterre_northeast/wiki/Sixi%C3%A8me-Terre-Wiki)
 > * [Введение](Введение)
 > * [Правила и основные понятия](Правила_и_основные_понятия)
 > * [Формы правления](Формы_правления)
